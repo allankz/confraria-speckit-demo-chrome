@@ -1,0 +1,18 @@
+# Node/JavaScript artifacts
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs and environment
+*.log
+*.tmp
+.env
+.env.*
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
